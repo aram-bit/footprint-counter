@@ -1,0 +1,23 @@
+/* Thin */
+@font-face {
+  font-family: 'MuseoModerno';
+  src: url('./font/MuseoModerno-Light.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* Regular */
+@font-face {
+  font-family: 'MuseoModerno';
+  src: url('./font/MuseoModerno-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Bold */
+@font-face {
+  font-family: 'MuseoModerno';
+  src: url('./font/MuseoModerno-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
